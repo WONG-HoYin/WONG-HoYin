@@ -32,3 +32,7 @@ Grade A project; Backend / API Developer. Node.js/Express REST APIs including th
 - **2023-2026** — BSc (Hons) Computer Science, Hong Kong Metropolitan University (HKMU) — Upper Second Class, Award GPA 3.46, Dean's List
 - **Sep 2022-Aug 2023** — BEng Information and Communications Technology, Technological and Higher Education Institute of Hong Kong (THEi), one year, then transferred to HKMU
 - **2015-2017** — Higher Diploma (HD), Hong Kong Design Institute (HKDI)
+
+## Recognition
+
+- 🏆 **PetVision** — Grade A final-year project, selected for [HKMU Best Projects (Yearly Selected 2025-2026)](https://www.hkmu.edu.hk/st/computing/fyp/best-projects/).
